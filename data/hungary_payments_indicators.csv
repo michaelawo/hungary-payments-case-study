@@ -1,0 +1,19 @@
+indicator,year,value,unit,source
+electronic_share_all_transactions,2021,31,percent_by_number,MNB Payment Systems Report 2024 & 2025
+electronic_share_all_transactions,2022,35,percent_by_number,MNB Payment Systems Report 2024
+electronic_share_all_transactions,2023,38,percent_by_number,MNB Payment Systems Report 2024 & 2025
+electronic_share_all_transactions,2024,42,percent_by_number,MNB Payment Systems Report 2025
+acceptance_cost_smallest_merchants,2021,2.6,percent_of_turnover,MNB Payment Systems Report 2024 & 2025 (merchants with HUF 0-1m quarterly electronic turnover)
+acceptance_cost_smallest_merchants,2022,2.7,percent_of_turnover,MNB Payment Systems Report 2024
+acceptance_cost_smallest_merchants,2023,3.1,percent_of_turnover,MNB Payment Systems Report 2024 & 2025
+acceptance_cost_smallest_merchants,2024,3.4,percent_of_turnover,MNB Payment Systems Report 2025
+acceptance_cost_target_smallest_merchants,2030,1.5,percent_of_turnover,MNB Payment Systems Report 2025 (target: up to 1.5%)
+card_purchases_domestic_number,2019,995,million_transactions,MNB Payment Systems Report 2025
+card_purchases_domestic_number,2024,1973,million_transactions,MNB Payment Systems Report 2025
+card_purchases_domestic_value,2019,7.7,HUF_trillion,MNB Payment Systems Report 2025
+card_purchases_domestic_value,2024,19.7,HUF_trillion,MNB Payment Systems Report 2025
+qvik_qr_nfc_deeplink_payments_number,2024,0.065,million_transactions,MNB Payment Systems Report 2025 (more than 65000)
+qvik_qr_nfc_deeplink_payments_value,2024,1.6,HUF_billion,MNB Payment Systems Report 2025
+qvik_merchants,2024,30000,merchants,MNB Payment Systems Report 2025 (end-2024)
+terminalization_rate,2024,47,percent_of_relevant_merchants,Mastercard Digital Payment Index Hungary 2025
+terminalization_rate,2025,52,percent_of_relevant_merchants,Mastercard Digital Payment Index Hungary 2025

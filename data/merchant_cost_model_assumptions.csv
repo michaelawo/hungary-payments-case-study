@@ -1,0 +1,5 @@
+parameter,value,unit,type,note
+quarterly_electronic_turnover,1000000,HUF,assumption,Top of MNB's smallest-merchant band (HUF 0-1m per quarter)
+card_cost_today,3.4,percent,sourced,MNB 2025: average for smallest merchants in 2024
+card_cost_mid_merchant_rate,1.5,percent,sourced,MNB 2025: average for HUF 2.5-25m merchants; also MNB's 2030 target for the smallest
+qvik_cost_scenario,0.5,percent,assumption,Illustrative only: MNB gives no merchant fee for qvik; real price depends on each bank's offer
